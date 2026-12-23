@@ -44,3 +44,16 @@ If you use IPFCM or IPFCM-NC, please cite:
 ### MATLAB dependency and `fkmnoise`
 
 The `fkmnoise` implementation in this project has been modified by the project authors and depends on functions from MATLAB’s Fuzzy Logic Toolbox, including `fcm`. Because of this dependency and the applicable MATLAB licensing restrictions, the `fkmnoise` implementation is not included in this repository. Users who need it must obtain MATLAB and the required toolbox under their own licence and create their own implementation of fkmnoise function. 
+
+## PENGUINS DATA 
+
+Please cite the authors if you are using the penguins data:
+
+@Manual{horst2020palmerpenguins,
+  title  = {palmerpenguins},
+  author = {Horst, Allison and Hill, Alison and Gorman, Kristen},
+  year   = {2020},
+  doi    = {10.5281/zenodo.3960218}
+}
+
+Code provided to create artificial outliers for this toy dataset.
